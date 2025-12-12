@@ -1,0 +1,91 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #0a1a2f;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #102a4c;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #1f3d66;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #4db8ff;
+}
+
+#status {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #ffd700;
+}
+
+.controls, .ship-picker {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+button {
+    background: #1f3d66;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #4db8ff;
+}
+
+.boards {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(10, 32px);
+    gap: 2px;
+    background: #102a4c;
+    padding: 10px;
+    border: 2px solid #1f3d66;
+    border-radius: 8px;
+}
+
+.cell {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #555;
+    text-align: center;
+    line-height: 32px;
+    font-size: 14px;
+    cursor: pointer;
+    background: #e0e0e0;
+    color: #000;
+}
+
+.cell.my { background: #b3d9ff; }
+.cell.enemy { background: #ffcccc; }
+
+.cell:hover {
+    background: #ffd700;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #102a4c;
+    border-top: 2px solid #1f3d66;
+    font-size: 14px;
+    color: #aaa;
+}

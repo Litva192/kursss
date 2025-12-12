@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>⚓ Морской бой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>⚓ Морской бой</h1>
+    <div id="status">Добро пожаловать!</div>
+</header>
+
+<section class="controls">
+    <label>Игрок: <input id="playerId" value="P1"></label>
+    <button id="newGameBot">🎮 Новая игра (бот)</button>
+    <button id="readyBtn">✅ Готово</button>
+</section>
+
+<section class="ship-picker">
+    <span>Длина корабля:</span>
+    <button data-len="4">4</button>
+    <button data-len="3">3</button>
+    <button data-len="2">2</button>
+    <button data-len="1">1</button>
+    <span>Ориентация:</span>
+    <button id="orientH">Горизонт</button>
+    <button id="orientV">Вертикаль</button>
+</section>
+
+<section class="boards">
+    <div>
+        <h2>Моё поле</h2>
+        <div id="myBoard" class="board"></div>
+    </div>
+    <div>
+        <h2>Поле соперника</h2>
+        <div id="enemyBoard" class="board"></div>
+    </div>
+</section>
+
+<footer>
+    <p>© Курсовая работа, 3 курс</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
